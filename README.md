@@ -1,8 +1,8 @@
 <img width="957" height="187" alt="asset1" src="https://github.com/user-attachments/assets/d8734ee6-7dec-4209-83c7-dc142e5d1a7b" />
 
 # Bio
-- 🧑‍💻 Sophron Ragozin
-- 🪪 sophrosha
+- Igor Ragozin
+- 🪪 Arelwan
 - 📆 17 year old
 - 🏙️ Perm/Russia
 
